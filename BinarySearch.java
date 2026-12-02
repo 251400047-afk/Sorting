@@ -7,7 +7,7 @@ public class BinarySearch {
         System.out.println(result+"  ");
     
     }
-
+    //searching method
     public  static <T extends Comparable<T>> int search(T arr[], T key){
         int start = 0;
         int end = arr.length-1;
