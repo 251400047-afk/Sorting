@@ -4,6 +4,7 @@ public class BinarySearch {
         String target = "Kashif";
         int result = search(name, target);
         System.out.println("===================Binary Search===================");
+        System.out.println(result+"  ");
     
     }
 
